@@ -1,0 +1,29 @@
+.header {
+    list-style-type: none;
+    display: flex;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #250902;
+    justify-content: center;
+    color: white;
+}
+
+body {
+    background-color: black;
+    color: white;
+    justify-content: center;
+    padding: 50px;
+}
+
+.ingredients {
+    padding-left: 75px;
+    font-size: larger;
+}
+
+.picture {
+    padding-left: 1500px;
+    display: flex;
+    height: 200px;
+    width: 200px;
+}
+    
